@@ -1,0 +1,33 @@
+# 06-spring-boot
+
+[Repository home](../README.md)
+
+Follow these topics from top to bottom. Check off a topic after practice and verification.
+
+- [ ] [01. Maven setup](01-maven-setup/README.md)
+- [ ] [02. Spring IoC DI](02-spring-ioc-di/README.md)
+- [ ] [03. Beans and scanning](03-beans-and-scanning/README.md)
+- [ ] [04. Boot auto configuration](04-boot-auto-configuration/README.md)
+- [ ] [05. Profiles and configuration](05-profiles-and-configuration/README.md)
+- [ ] [06. Spring MVC](06-spring-mvc/README.md)
+- [ ] [07. REST controllers](07-rest-controllers/README.md)
+- [ ] [08. Service repository layers](08-service-repository-layers/README.md)
+- [ ] [09. DTO mapping](09-dto-mapping/README.md)
+- [ ] [10. Validation](10-validation/README.md)
+- [ ] [11. Exception handling](11-exception-handling/README.md)
+- [ ] [12. JPA Hibernate](12-jpa-hibernate/README.md)
+- [ ] [13. Entity relationships N plus 1](13-entity-relationships-n-plus-1/README.md)
+- [ ] [14. Transactions](14-transactions/README.md)
+- [ ] [15. Pagination](15-pagination/README.md)
+- [ ] [16. Flyway migrations](16-flyway-migrations/README.md)
+- [ ] [17. Spring Security](17-spring-security/README.md)
+- [ ] [18. OAuth2 OIDC JWT](18-oauth2-oidc-jwt/README.md)
+- [ ] [19. RBAC](19-rbac/README.md)
+- [ ] [20. OpenAPI Swagger](20-openapi-swagger/README.md)
+- [ ] [21. HTTP clients](21-http-clients/README.md)
+- [ ] [22. Caching](22-caching/README.md)
+- [ ] [23. Spring Batch](23-spring-batch/README.md)
+- [ ] [24. WebSocket SSE](24-websocket-sse/README.md)
+- [ ] [25. JUnit Mockito MockMvc](25-junit-mockito-mockmvc/README.md)
+- [ ] [26. Testcontainers](26-testcontainers/README.md)
+- [ ] [27. Actuator](27-actuator/README.md)
